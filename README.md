@@ -39,4 +39,18 @@ Add this line (example):
 <p><strong>Deployed by:</strong> DMI Cohort 2 | Rahul Sharma | Group 4 | Week 1 | 16-01-2026</p>
 ```
 
+### Footer Requirement 
+Date in the footer is set to be change dnamically by using the below code snippet
+
+<span id="deployDate"></span>
+<script>
+  const today = new Date();
+
+  const options = { day: '2-digit', month: 'short', year: 'numeric' };
+  const formattedDate = today.toLocaleDateString('en-GB', options);
+
+  document.getElementById('deployDate').textContent = formattedDate;
+</script>
+
+
 ✅ This proof must be visible in your browser screenshot submission.
