@@ -10,6 +10,7 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
 </head>
 
+
 <body>
 
   <!-- NAVBAR -->
@@ -602,14 +603,21 @@
       <div class="footer-bottom">
         <p>© <span id="year"></span> Pravin Mishra. All rights reserved.</p>
         <p>Crafted with <span>cloud</span> excellence by Pravin Mishra</p>
-        <p>Pravin Mishra Portfolio v1.0 — Deployed on 06-02-2026 — By Giftus Joshua Daniel R</p>
+        <p>Pravin Mishra Portfolio v1.0 — Deployed on <span id="deployDate"></span> — By Giftus Joshua Daniel R</p>
       </div>
        
     </div>
    
   </footer>
 
+<script>
+  const today = new Date();
 
+  const options = { day: '2-digit', month: 'short', year: 'numeric' };
+  const formattedDate = today.toLocaleDateString('en-GB', options);
+
+  document.getElementById('deployDate').textContent = formattedDate;
+</script>
 
 </body>
 
